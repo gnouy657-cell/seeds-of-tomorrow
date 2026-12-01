@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.background-image {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)),
+        url("images/community.jpg") center / cover no-repeat;
+    min-height: 500px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 7vw, 6.25rem);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+header h3 {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+header a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ff6600;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 1.5;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    header {
+        min-height: 400px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    header h3 {
+        font-size: 20px;
+    }
+}
