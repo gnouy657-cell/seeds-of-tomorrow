@@ -180,6 +180,72 @@ main {
     flex-direction: column;
 }
 
+.inspirations h2,
+.inspirations h3 {
+    text-align: center;
+}
+
+.inspirations {
+    background-color: #def1e4;
+    padding: 50px 30px;
+}
+
+.inspiration-card {
+    position: relative;
+    align-self: start;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    height: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.inspiration-card .grid-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+}
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.inspiration-card:hover {
+    transform: translateY(-5px);
+}
+
+.inspiration-card:hover .image-overlay {
+    opacity: 1;
+}
+
+.crop-bottom {
+    height: 215px !important;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.crop-top {
+    height: 215px !important;
+    object-fit: cover;
+    object-position: center 50% !important;
+}
+
 footer {
     color: white;
     padding: 100px 0;
