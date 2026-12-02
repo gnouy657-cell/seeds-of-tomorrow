@@ -1,13 +1,15 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
+    padding: 0;
     background-color: #f4f4f4;
 }
 
 .background-image {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 0 20px;
 }
 
 header {
@@ -65,9 +67,10 @@ header a {
 }
 
 main {
-    max-width: 1100px;
-    margin: 50px auto;
-    padding: 0 20px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
 }
 
 .education-grid {
@@ -107,8 +110,21 @@ main {
 }
 
 .education-inspiration {
-    padding: 50px 20px;
+    padding: 50px 20px 85px;
     background-color: #c7e6c7;
+    text-align: center;
+}
+
+.education-card img {
+    filter: grayscale(0%);
+    transition: filter 0.4s ease;
+}
+
+.education-card img:hover {
+    filter: grayscale(100%);
+}
+
+.section-title {
     text-align: center;
 }
 
@@ -179,16 +195,6 @@ main {
     flex-direction: column;
 }
 
-.inspirations h2,
-.inspirations h3 {
-    text-align: center;
-}
-
-.inspirations {
-    background-color: #def1e4;
-    padding: 50px 30px;
-}
-
 .inspiration-card {
     position: relative;
     align-self: start;
@@ -247,7 +253,7 @@ main {
 
 .beyond-classroom {
     padding: 50px 20px;
-    background-color: #c7e6c7;
+    background-color:#c7e6c7;
     text-align: center;
 }
 
@@ -257,18 +263,10 @@ main {
     line-height: 1.6;
 }
 
-.instagram-embed {
-    max-width: 540px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-}
-
 .instagram-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
-    max-width: 1100px;
     margin: 30px auto 0;
     align-items: stretch;
 }
@@ -277,7 +275,8 @@ main {
     display: flex;
     justify-content: center;
     min-width: 0;
-    height: 600%;
+    overflow: hidden;
+    height: 600px;
     overflow: hidden;
 }
 
@@ -292,11 +291,6 @@ main {
     .instagram-grid {
         grid-template-columns: 1fr;
     }
-}
-
-.instagram-card {
-    height: 600px;
-    overflow: hidden;
 }
 
 .instagram-card .instagram-media,
@@ -322,8 +316,6 @@ footer {
     justify-content: center;
     gap: 50px;
     padding: 30px 20px;
-    max-width: 1100px;
-    margin: 0 auto;
 }
 
 .footer-grid h3 {
@@ -347,7 +339,7 @@ footer {
     opacity: 0.8;
 }
 
-.footer a:hover {
+footer a:hover {
     opacity: 1;
 }
 
@@ -355,6 +347,11 @@ footer {
     margin: 0;
     line-height: 1.5;
     opacity: 0.8;
+}
+
+.footer-credit {
+    text-align: center;
+    margin-top: 25px;
 }
 
 @media (max-width: 768px) {
@@ -373,7 +370,7 @@ footer {
         font-size: 16px;
     }
 
-    header h3 {
+    header h2 {
         font-size: 20px;
     }
 }
@@ -388,3 +385,155 @@ footer {
     }
 }
 
+.stories-page {
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 30px;
+    background-color: #def1e4;
+    border-radius: 10px;
+}
+
+.story {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.story h1 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.story p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 768px) {
+    .stories-page {
+        margin: 25px auto;
+        padding: 30px 20px;
+    }
+
+    .story p {
+        font-size: 16px;
+    }
+}
+
+.story-intro {
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 45px;
+}
+
+.story h2 {
+    margin-top: 40px;
+    margin-bottom: 18px;
+}
+
+.story-ending {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 19px;
+}
+
+.stories-page .tab-pane {
+    display: none;
+}
+
+.stories-page .tab-pane:target {
+    display: block;
+}
+
+.stories-page:not(:has(.tab-pane:target))
+#moment-it-clicked {
+    display: block;
+}
+
+.stories-page h1,
+.stories-page h2,
+.stories-page p {
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header,
+.education-selection,
+.education-inspiration,
+.beyond-classroom,
+footer {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.education-grid,
+.grid-3-columns,
+.instagram-grid,
+.footer-grid {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.learning-table {
+    background-color: #def1e4;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.learning-table h2 {
+    margin-bottom: 15px;
+}
+
+.learning-table > p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.table-responsive {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.learning-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: left;
+}
+
+.learning-table th,
+.learning-table td {
+    padding: 18px;
+    border: 1px solid #c7d9ca;
+    line-height: 1.5;
+}
+
+.learning-table th {
+    background-color: #258877;
+    color: white;
+    font-weight: 600;
+}
+
+.learning-table tbody tr:nth-child(even) {
+    background-color: #f1f7f1;
+}
+
+@media (max-width: 768px) {
+    .learning-table th,
+    .learning-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+.back-home {
+    text-align: center;
+    margin-top: 45px;
+}
